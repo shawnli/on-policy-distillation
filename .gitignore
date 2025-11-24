@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model outputs
+gkd_output/
+gkd_math_model/
+gkd_student_model/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Logs
+*.log
+wandb/
+runs/
+
+# Data
+data/
+datasets/
+
+# macOS
+.DS_Store
+
+# Checkpoints
+checkpoint-*/
